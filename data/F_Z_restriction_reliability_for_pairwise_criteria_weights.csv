@@ -1,0 +1,10 @@
+﻿Linguistic Restriction,Fuzzy Scale,Linguistic Reliability,Fuzzy Scale
+AM: Absolutely More,"(7,9,9)",AR: Absolutely Reliable,"(1,1,1)"
+GM: Greatly More,"(5,7,9)",SR: Strongly Reliable,"(0.7,0.8,0.9)"
+MM: Moderately More,"(3,5,7)",VHR: Very Highly Reliable,"(0.6,0.7,0.8)"
+WM: Weakly More,"(1,3,5)",HR: Highly Reliable,"(0.5,0.6,0.7)"
+E: Equal,"(1,1,1)",FR: Fairly Reliable,"(0.4,0.5,0.6)"
+WL: Weakly Low,"(1/5,1/3,1)",WR: Weakly Reliable,"(0.3,0.4,0.5)"
+ML: Moderately Low,"(1/7,1/5,1/3)",VWR: Very Weakly Reliable,"(0.2,0.3,0.4)"
+GL: Greatly Low,"(1/9,1/7,1/5)",SU: Strongly Unreliable,"(0.1,0.2,0.3)"
+AL: Absolutely Low,"(1/9,1/9,1/7)",AU: Absolutely Unreliable,"(0,0.1,0.2)"
