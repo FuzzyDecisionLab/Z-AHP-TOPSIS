@@ -488,18 +488,18 @@ compute_z_topsis <- function(perf_tbl, weight_tbl, criteria_orientation) {
 # -----------------------------
 # Run
 # -----------------------------
-if (!dir.exists("outputs")) dir.create("outputs", recursive = TRUE)
+if (!dir.exists("../outputs")) dir.create("../outputs", recursive = TRUE)
 
 weights_obj <- build_leaf_weights(dm_paths, pairwise_scale_path)
 weight_tbl <- normalize_weight_criteria(weights_obj$weights)
 perf_tbl <- normalize_perf_columns(load_performance(perf_path, alt_scale_path))
 topsis_obj <- compute_z_topsis(perf_tbl, weight_tbl, criteria_orientation)
 
-write.csv(flatten_pairwise_matrix(weights_obj$aggregated_matrix), "outputs/aggregated_pairwise_matrix.csv", row.names = FALSE)
-write.csv(weight_tbl, "outputs/criteria_weights.csv", row.names = FALSE)
-write.csv(flatten_tri_df(topsis_obj$normalized, weight_tbl$criterion), "outputs/normalized_initial_decision_matrix.csv", row.names = FALSE)
-write.csv(flatten_tri_df(topsis_obj$weighted, weight_tbl$criterion), "outputs/weighted_decision_matrix.csv", row.names = FALSE)
-write.csv(topsis_obj$ranking, "outputs/z_topsis_ranking.csv", row.names = FALSE)
-write.csv(weights_obj$consistency, "outputs/pairwise_consistency.csv", row.names = FALSE)
+write.csv(flatten_pairwise_matrix(weights_obj$aggregated_matrix), "../outputs/aggregated_pairwise_matrix.csv", row.names = FALSE)
+write.csv(weight_tbl, "../outputs/criteria_weights.csv", row.names = FALSE)
+write.csv(flatten_tri_df(topsis_obj$normalized, weight_tbl$criterion), "../outputs/normalized_initial_decision_matrix.csv", row.names = FALSE)
+write.csv(flatten_tri_df(topsis_obj$weighted, weight_tbl$criterion), "../outputs/weighted_decision_matrix.csv", row.names = FALSE)
+write.csv(topsis_obj$ranking, "../outputs/z_topsis_ranking.csv", row.names = FALSE)
+write.csv(weights_obj$consistency, "../outputs/pairwise_consistency.csv", row.names = FALSE)
 
-cat("Done. Outputs written to ./outputs\n")
+cat("Done. ../outputs written to ./../outputs\n")
